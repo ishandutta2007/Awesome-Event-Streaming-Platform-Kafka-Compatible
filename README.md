@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Cloud Infrastructure (OCI) Streaming](https://oracle.com)**  
-
-  Fully managed, Apache Kafka-compatible real-time event streaming service integrated natively with OCI GoldenGate CDC, Functions, and Oracle Autonomous Database.
-
-
-
-- **[Confluent Cloud](https://confluent.io)**  
-
-  Cloud-native, fully managed Apache Kafka platform powered by the Kora engine featuring Freight/Enterprise clusters, Schema Registry, Tableflow (Apache Iceberg), and managed Apache Flink.
-
-
-
-- **[Redpanda Cloud](https://redpanda.com)**  
-
-  High-performance Kafka-API-compatible streaming platform written in C++ offering tiered object storage, ultra-low tail latency, and zero-JVM operational overhead across cloud and BYOC deployments.
-
-
-
-- **[Amazon MSK (Managed Streaming for Apache Kafka)](https://amazon.com)**  
-
-  Fully managed AWS service for building and running Apache Kafka clusters with Provisioned and Serverless modes, MSK Connect, IAM authentication, and tiered S3 storage.
-
-
-
-- **[Upstash Kafka](https://upstash.com)**  
-
-  Serverless, per-request priced Kafka-compatible streaming service featuring built-in HTTP/REST producers and consumers, global multi-region replication, and zero cluster provisioning.
-
-
-
-- **[Aiven for Apache Kafka](https://aiven.io)**  
-
-  Managed multi-cloud Apache Kafka service across AWS, GCP, Azure, and DigitalOcean bundling Kafka Connect, Karapace Schema Registry, Tiered Storage, and MirrorMaker2.
-
-
-
-- **[Microsoft Azure Event Hubs](https://microsoft.com)**  
-
-  Big-data streaming platform and event ingestion service providing a native Apache Kafka endpoint so existing Kafka producers and consumers run without code changes.
-
-
-
-- **[CloudKarafka (by 84codes)](https://cloudkarafka.com)**  
-
-  Managed Apache Kafka-as-a-Service offering dedicated clusters, automated upgrades, integrated schema registry, and developer-friendly monitoring tools.
-
-
-
-- **[WarpStream (by Confluent)](https://warpstream.com)**  
-
-  Apache Kafka-compatible streaming engine built directly on top of cloud object storage (S3/GCS/Azure Blob) with stateless agents, zero local disks, and zero inter-zone networking fees.
-
-
-
-- **[AutoMQ Cloud](https://automq.com)**  
-
-  Cloud-native, diskless Apache Kafka distribution separating stateless compute brokers from S3/object storage for instant partition auto-balancing and 10x cost efficiency.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Microsoft Azure Event Hubs](https://microsoft.com)** | Big-data streaming platform and event ingestion service providing a native Apache Kafka endpoint so existing Kafka producers and consumers run without code changes. | Basic: ~$0.015/TU-hr (~$10.95/mo) + $0.028/M events; Standard (with Kafka): ~$0.03/TU-hr (~$21.90/mo) | No always-free SKU; Azure Free Account provides $200 credit for 30 days. | Microsoft: ~$245B+ annual revenue (~$3T+ market cap) |
+| **[Amazon MSK (Managed Streaming for Apache Kafka)](https://amazon.com)** | Fully managed AWS service for building and running Apache Kafka clusters with Provisioned and Serverless modes, MSK Connect, IAM authentication, and tiered S3 storage. | MSK Serverless: ~$0.75/cluster-hr (~$547.50/mo) + $0.0015/partition-hr + $0.10/GB in | No AWS Free Tier for MSK; billed from cluster creation. | Amazon: ~$638B+ annual revenue (~$2T+ market cap) |
+| **[Oracle Cloud Infrastructure (OCI) Streaming](https://oracle.com)** | Fully managed, Apache Kafka-compatible real-time event streaming service integrated natively with OCI GoldenGate CDC, Functions, and Oracle Autonomous Database. | Pay-as-you-go per GB transferred (PUT/GET) and GB-hour stored (24h–7d retention) | No Always Free tier; Oracle Cloud Free Trial provides $300 credit for 30 days. | Oracle: ~$53B+ annual revenue (~$400B+ market cap) |
+| **[Confluent Cloud](https://confluent.io)** | Cloud-native, fully managed Apache Kafka platform powered by the Kora engine featuring Freight/Enterprise clusters, Schema Registry, Tableflow (Apache Iceberg), and managed Apache Flink. | Basic tier starts at $0 (scales to zero when idle; usage-based eCKU/GB) | $400 free credit valid for 30 days (no credit card required). | Confluent: $1.167B FY2025 revenue ($11B IBM acquisition valuation) |
+| **[WarpStream (by Confluent)](https://warpstream.com)** | Apache Kafka-compatible streaming engine built directly on top of cloud object storage (S3/GCS/Azure Blob) with stateless agents, zero local disks, and zero inter-zone networking fees. | BYOC usage-based pricing per GiB uncompressed data written + storage | $400 free credits upon sign-up; credits never expire, no credit card required. | Confluent (Parent): $1.167B FY2025 revenue ($11B valuation; acquired WarpStream for $220M) |
+| **[Aiven for Apache Kafka](https://aiven.io)** | Managed multi-cloud Apache Kafka service across AWS, GCP, Azure, and DigitalOcean bundling Kafka Connect, Karapace Schema Registry, Tiered Storage, and MirrorMaker2. | Developer tier starts at $35/month (~$0.04/hr, up to 1 MB/s throughput) | Promotional credits / trial available; legacy free Kafka tier retiring Jan 16, 2027. | Aiven: $3B valuation (~$100M+ ARR) |
+| **[Redpanda Cloud](https://redpanda.com)** | High-performance Kafka-API-compatible streaming platform written in C++ offering tiered object storage, ultra-low tail latency, and zero-JVM operational overhead across cloud and BYOC deployments. | Serverless: ~$0.10/cluster-hr + partition-hr + GB in/out + storage | $100 free credits valid for 30 days (no credit card required). | Redpanda Data: $1B valuation (~$26M est. ARR) |
+| **[CloudKarafka (by 84codes)](https://cloudkarafka.com)** | Managed Apache Kafka-as-a-Service offering dedicated clusters, automated upgrades, integrated schema registry, and developer-friendly monitoring tools. | Dedicated plans start at $95/month (single-node) | Developer Duck (always-free shared plan): max 5 topics, 10MB data per topic. | 84codes: ~$24M–$30.5M est. ARR (bootstrapped) |
+| **[AutoMQ Cloud](https://automq.com)** | Cloud-native, diskless Apache Kafka distribution separating stateless compute brokers from S3/object storage for instant partition auto-balancing and 10x cost efficiency. | ~$0.411/broker-hr + ~$0.008–$0.02/GiB ingress + ~$0.005–$0.01/GiB retention | $1,400 free trial credits valid for 30 days (no credit card required). | AutoMQ: ~$10M–$14M total funding (private) |
+| **[Upstash Kafka](https://upstash.com)** | Serverless, per-request priced Kafka-compatible streaming service featuring built-in HTTP/REST producers and consumers, global multi-region replication, and zero cluster provisioning. *(Deprecated/shut down)* | Deprecated (historically per-request/message; ~$0.60/100K messages) | Deprecated (historically always-free tier: 10,000 messages/day). | Upstash: ~$11.9M total funding (>$1M ARR) |
 
 
 
