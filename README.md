@@ -5,7 +5,7 @@
 # 🚀 Awesome Event Streaming Platforms (Kafka-Compatible)
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Event-Streaming-Platform-Kafka-Compatible/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Event-Streaming-Platform-Kafka-Compatible?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+<a href="https://github.com/ishandutta2007/Awesome-Event-Streaming-Platform-Kafka-Compatible/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Event-Streaming-Platform-Kafka-Compatible?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
 <a href="https://github.com/ishandutta2007/Awesome-Event-Streaming-Platform-Kafka-Compatible/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
 <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
@@ -60,57 +60,57 @@ The global **Event Streaming & Real-Time Data Platform** market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub Stars (descending):
+Sorted by GitHub_Stars (descending):
 
-- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
+- **[Apache Kafka (`apache/kafka`)](https://github.com/apache/kafka)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/kafka?style=social&color=white)](https://github.com/apache/kafka/stargazers)  
   Flagship open-source distributed event streaming platform powering high-throughput, fault-tolerant publish-subscribe commit logs, Kafka Streams, Kafka Connect, and KRaft consensus without ZooKeeper.
 
-- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub Stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
+- **[Apache Flink (`apache/flink`)](https://github.com/apache/flink)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/flink?style=social&color=white)](https://github.com/apache/flink/stargazers)  
   Industry-standard stateful stream processing engine for unbounded and bounded data streams with native Apache Kafka connectors, exactly-once semantics, and Flink SQL.
 
-- **[Apache Pulsar (`apache/pulsar`)](https://github.com/apache/pulsar)** [![GitHub Stars](https://img.shields.io/github/stars/apache/pulsar?style=social&color=white)](https://github.com/apache/pulsar/stargazers)  
+- **[Apache Pulsar (`apache/pulsar`)](https://github.com/apache/pulsar)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/pulsar?style=social&color=white)](https://github.com/apache/pulsar/stargazers)  
   CNCF graduated distributed messaging and streaming platform separating stateless serving brokers from Apache BookKeeper storage while natively supporting the Kafka wire protocol via Kafka-on-Pulsar (`KoP`).
 
-- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
+- **[Debezium (`debezium/debezium`)](https://github.com/debezium/debezium)** [![GitHub_Stars](https://img.shields.io/github/stars/debezium/debezium?style=social&color=white)](https://github.com/debezium/debezium/stargazers)  
   Industry-standard open-source Change Data Capture (CDC) platform streaming real-time row-level changes from PostgreSQL, MySQL, Oracle, SQL Server, and MongoDB directly into Kafka topics.
 
-- **[Redpanda (`redpanda-data/redpanda`)](https://github.com/redpanda-data/redpanda)** [![GitHub Stars](https://img.shields.io/github/stars/redpanda-data/redpanda?style=social&color=white)](https://github.com/redpanda-data/redpanda/stargazers)  
+- **[Redpanda (`redpanda-data/redpanda`)](https://github.com/redpanda-data/redpanda)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/redpanda?style=social&color=white)](https://github.com/redpanda-data/redpanda/stargazers)  
   Ultra-fast, Kafka-API-compatible streaming data engine engineered in C++ using a thread-per-core Seastar architecture with built-in Schema Registry, HTTP Pandaproxy, and tiered S3 storage.
 
-- **[Sarama (`IBM/sarama`)](https://github.com/IBM/sarama)** [![GitHub Stars](https://img.shields.io/github/stars/IBM/sarama?style=social&color=white)](https://github.com/IBM/sarama/stargazers)  
+- **[Sarama (`IBM/sarama`)](https://github.com/IBM/sarama)** [![GitHub_Stars](https://img.shields.io/github/stars/IBM/sarama?style=social&color=white)](https://github.com/IBM/sarama/stargazers)  
   Pure Go client library for Apache Kafka supporting high-throughput producers, consumer groups, SASL/TLS authentication, and full protocol compatibility.
 
-- **[Provectus Kafka UI (`provectus/kafka-ui`)](https://github.com/provectus/kafka-ui)** [![GitHub Stars](https://img.shields.io/github/stars/provectus/kafka-ui?style=social&color=white)](https://github.com/provectus/kafka-ui/stargazers)  
+- **[Provectus Kafka UI (`provectus/kafka-ui`)](https://github.com/provectus/kafka-ui)** [![GitHub_Stars](https://img.shields.io/github/stars/provectus/kafka-ui?style=social&color=white)](https://github.com/provectus/kafka-ui/stargazers)  
   Popular open-source web UI for managing Apache Kafka clusters, inspecting topics/partitions, browsing messages, and monitoring consumer group lag.
 
-- **[AutoMQ (`AutoMQ/automq`)](https://github.com/AutoMQ/automq)** [![GitHub Stars](https://img.shields.io/github/stars/AutoMQ/automq?style=social&color=white)](https://github.com/AutoMQ/automq/stargazers)  
+- **[AutoMQ (`AutoMQ/automq`)](https://github.com/AutoMQ/automq)** [![GitHub_Stars](https://img.shields.io/github/stars/AutoMQ/automq?style=social&color=white)](https://github.com/AutoMQ/automq/stargazers)  
   Next-generation open-source (Apache 2.0) cloud-native fork of Apache Kafka engineered for shared object storage (S3/MinIO) with sub-second partition reassignment, zero cross-AZ traffic, and 100% Kafka protocol compatibility.
 
-- **[RisingWave (`risingwavelabs/risingwave`)](https://github.com/risingwavelabs/risingwave)** [![GitHub Stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
+- **[RisingWave (`risingwavelabs/risingwave`)](https://github.com/risingwavelabs/risingwave)** [![GitHub_Stars](https://img.shields.io/github/stars/risingwavelabs/risingwave?style=social&color=white)](https://github.com/risingwavelabs/risingwave/stargazers)  
   Cloud-native, Postgres-compatible streaming SQL database that ingests Kafka streams in real time to maintain incrementally updated materialized views.
 
-- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
+- **[Redpanda Connect (`redpanda-data/connect`)](https://github.com/redpanda-data/connect)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/connect?style=social&color=white)](https://github.com/redpanda-data/connect/stargazers)  
   High-performance, declarative stream processor (formerly Benthos) with hundreds of connectors for bridging Kafka, S3, databases, and AI/LLM pipelines.
 
-- **[Strimzi (`strimzi/strimzi-kafka-operator`)](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub Stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
+- **[Strimzi (`strimzi/strimzi-kafka-operator`)](https://github.com/strimzi/strimzi-kafka-operator)** [![GitHub_Stars](https://img.shields.io/github/stars/strimzi/strimzi-kafka-operator?style=social&color=white)](https://github.com/strimzi/strimzi-kafka-operator/stargazers)  
   Premier CNCF open-source Kubernetes Operator automating the deployment, rolling upgrades, mTLS/SCRAM security, Cruise Control partition rebalancing, and MirrorMaker2 geo-replication of Apache Kafka.
 
-- **[kcat (`edenhill/kcat`)](https://github.com/edenhill/kcat)** [![GitHub Stars](https://img.shields.io/github/stars/edenhill/kcat?style=social&color=white)](https://github.com/edenhill/kcat/stargazers)  
+- **[kcat (`edenhill/kcat`)](https://github.com/edenhill/kcat)** [![GitHub_Stars](https://img.shields.io/github/stars/edenhill/kcat?style=social&color=white)](https://github.com/edenhill/kcat/stargazers)  
   Generic non-JVM command-line producer and consumer for Apache Kafka (formerly `kafkacat`), indispensable for debugging topics, offsets, and metadata.
 
-- **[Confluent Kafka Go (`confluentinc/confluent-kafka-go`)](https://github.com/confluentinc/confluent-kafka-go)** [![GitHub Stars](https://img.shields.io/github/stars/confluentinc/confluent-kafka-go?style=social&color=white)](https://github.com/confluentinc/confluent-kafka-go/stargazers)  
+- **[Confluent Kafka Go (`confluentinc/confluent-kafka-go`)](https://github.com/confluentinc/confluent-kafka-go)** [![GitHub_Stars](https://img.shields.io/github/stars/confluentinc/confluent-kafka-go?style=social&color=white)](https://github.com/confluentinc/confluent-kafka-go/stargazers)  
   Official Confluent Go client for Apache Kafka wrapping `librdkafka` for high-performance, low-latency event streaming.
 
-- **[Redpanda Console (`redpanda-data/console`)](https://github.com/redpanda-data/console)** [![GitHub Stars](https://img.shields.io/github/stars/redpanda-data/console?style=social&color=white)](https://github.com/redpanda-data/console/stargazers)  
+- **[Redpanda Console (`redpanda-data/console`)](https://github.com/redpanda-data/console)** [![GitHub_Stars](https://img.shields.io/github/stars/redpanda-data/console?style=social&color=white)](https://github.com/redpanda-data/console/stargazers)  
   Developer-friendly web UI for Kafka and Redpanda offering topic exploration, Protobuf/Avro/JSON deserialization, ACL management, and Kafka Connect inspection.
 
-- **[Kafbat UI (`kafbat/kafka-ui`)](https://github.com/kafbat/kafka-ui)** [![GitHub Stars](https://img.shields.io/github/stars/kafbat/kafka-ui?style=social&color=white)](https://github.com/kafbat/kafka-ui/stargazers)  
+- **[Kafbat UI (`kafbat/kafka-ui`)](https://github.com/kafbat/kafka-ui)** [![GitHub_Stars](https://img.shields.io/github/stars/kafbat/kafka-ui?style=social&color=white)](https://github.com/kafbat/kafka-ui/stargazers)  
   Actively maintained community fork of Kafka UI providing multi-cluster monitoring, Schema Registry integration, RBAC, and message filtering.
 
-- **[Apicurio Registry (`Apicurio/apicurio-registry`)](https://github.com/Apicurio/apicurio-registry)** [![GitHub Stars](https://img.shields.io/github/stars/Apicurio/apicurio-registry?style=social&color=white)](https://github.com/Apicurio/apicurio-registry/stargazers)  
+- **[Apicurio Registry (`Apicurio/apicurio-registry`)](https://github.com/Apicurio/apicurio-registry)** [![GitHub_Stars](https://img.shields.io/github/stars/Apicurio/apicurio-registry?style=social&color=white)](https://github.com/Apicurio/apicurio-registry/stargazers)  
   Open-source high-performance Schema Registry and API artifact store supporting Avro, Protobuf, JSON Schema, and Confluent-compatible REST APIs.
 
-- **[Karapace (`Aiven-Open/karapace`)](https://github.com/Aiven-Open/karapace)** [![GitHub Stars](https://img.shields.io/github/stars/Aiven-Open/karapace?style=social&color=white)](https://github.com/Aiven-Open/karapace/stargazers)  
+- **[Karapace (`Aiven-Open/karapace`)](https://github.com/Aiven-Open/karapace)** [![GitHub_Stars](https://img.shields.io/github/stars/Aiven-Open/karapace?style=social&color=white)](https://github.com/Aiven-Open/karapace/stargazers)  
   Open-source Apache Kafka Schema Registry and Kafka REST Proxy developed by Aiven as a drop-in replacement for Confluent Schema Registry.
 
 ---
@@ -120,7 +120,7 @@ Sorted by GitHub Stars (descending):
 Contributions are welcome! Feel free to open a Pull Request to add or update entries:
 1. Keep descriptions factual, concise, and link to official sites or GitHub repositories.
 2. For SaaS entries, include specific starting prices, free tier/trial limits, and company size.
-3. For Open-Source entries, include the GitHub star badge linking to `/stargazers` and maintain descending star order.
+3. For Open-Source entries, include the GitHub Stars_Badge linking to `/stargazers` and maintain descending star order.
 
 ---
 
@@ -143,4 +143,4 @@ If you found this curated list helpful, please consider:
 
 ## ⚠️ Disclaimer
 
-Pricing, free tier limits, company valuations, and GitHub star counts are periodically updated based on publicly available information and may change over time. Always verify current terms on each vendor's official website.
+Pricing, free tier limits, company valuations, and GitHub Stars_Counts are periodically updated based on publicly available information and may change over time. Always verify current terms on each vendor's official website.
