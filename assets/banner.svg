@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#131c36"/>
+      <stop offset="100%" stop-color="#1c1238"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04" stroke-width="1">
+    <path d="M0 60 H1200 M0 120 H1200 M0 180 H1200 M0 240 H1200"/>
+    <path d="M150 0 V300 M300 0 V300 M450 0 V300 M600 0 V300 M750 0 V300 M900 0 V300 M1050 0 V300"/>
+  </g>
+
+  <!-- Animated Background Orbs (kept behind text) -->
+  <circle cx="220" cy="150" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Event Stream Flows at Bottom/Edges (never overlapping title/subtitle) -->
+  <g fill="none" stroke-width="2" stroke-opacity="0.45">
+    <path d="M 40 262 Q 300 242, 600 262 T 1160 262" stroke="#38bdf8" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" values="0;-40" dur="2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 40 274 Q 300 290, 600 274 T 1160 274" stroke="#c084fc" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" values="0;-40" dur="2.6s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Data Packets on the Stream -->
+  <circle r="4" fill="#38bdf8">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M 40 262 Q 300 242, 600 262 T 1160 262"/>
+  </circle>
+  <circle r="4" fill="#c084fc">
+    <animateMotion dur="6.5s" repeatCount="indefinite" path="M 40 274 Q 300 290, 600 274 T 1160 274"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle (guaranteed on top, high contrast) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="460" y="42" width="280" height="28" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="600" y="61" fill="#38bdf8" font-size="13" font-weight="600" letter-spacing="1.5">CURATED ECOSYSTEM • 2026</text>
+
+    <text x="600" y="128" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-0.5">
+      Event Streaming Platforms
+    </text>
+    <text x="600" y="168" fill="url(#accentGrad)" font-size="24" font-weight="700">
+      Kafka-Compatible Brokers, Diskless Engines &amp; Ecosystem
+    </text>
+    <text x="600" y="206" fill="#94a3b8" font-size="16" font-weight="400">
+      Managed SaaS Platforms • Open-Source Projects • CDC, Schema Registries &amp; Kubernetes Operators
+    </text>
+  </g>
+</svg>
